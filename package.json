@@ -1,0 +1,38 @@
+{
+  "name": "xhs-team-asset-lib",
+  "version": "1.0.2",
+  "description": "小红书素材资产库怎么做？面向小红书运营与团队管理者的团队协作权限与素材资产库搭建 Skill。覆盖小红书运营中的素材库、团队协作、权限管理、资产管理、协作规范、素材复用等高频问题；",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "xhs-team-asset-lib",
+    "plugin_name": "小红书团队协作权限与素材资产库搭建",
+    "skill_id": "xhs-team-asset-lib",
+    "skill_name": "小红书团队协作权限与素材资产库搭建",
+    "task_label": "素材资产库"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "小红书",
+    "小红书运营",
+    "种草",
+    "笔记",
+    "私域运营",
+    "xiaohongshu",
+    "rednote",
+    "xhs",
+    "素材库",
+    "团队协作",
+    "权限管理",
+    "素材复用",
+    "资产管理"
+  ]
+}
